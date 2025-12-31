@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "school-mcp"
+name = "iflow-mcp_54yyyu_school-mcp"
 version = "0.1.0"
 description = "MCP Server for School-related functionalities"
 requires-python = ">=3.8"
@@ -17,6 +17,9 @@ dependencies = [
     "tqdm",
     "python-dotenv",
 ]
+
+[project.scripts]
+school-mcp = "school_mcp.server:mcp"
 
 [project.optional-dependencies]
 dev = [
